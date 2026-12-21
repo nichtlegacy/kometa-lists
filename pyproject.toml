@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "kometa-lists"
-version = "0.1.0rc1"
+version = "0.1.0rc2"
 description = "Build local text files and maintain TMDB movie lists for Kometa"
 requires-python = ">=3.12"
 readme = "README.md"

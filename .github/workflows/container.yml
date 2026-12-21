@@ -44,9 +44,13 @@ jobs:
             --tag "$IMAGE:$GITHUB_REF_NAME" --metadata-file "$RUNNER_TEMP/build.json" --push .
           digest=$(jq -er '."containerimage.digest"' "$RUNNER_TEMP/build.json")
           echo "$IMAGE@$digest" | tee -a "$GITHUB_STEP_SUMMARY"
+          docker buildx imagetools inspect --raw "$IMAGE@$digest" > "$RUNNER_TEMP/index.json"
           for arch in amd64 arm64; do
+            platform_digest=$(jq -er --arg arch "$arch" \
+              '.manifests[] | select(.platform.os == "linux" and .platform.architecture == $arch) | .digest' \
+              "$RUNNER_TEMP/index.json")
             docker run --pull=always --rm --platform "linux/$arch" --network none \
-              --read-only --cap-drop ALL "$IMAGE@$digest" demo
+              --read-only --cap-drop ALL "$IMAGE@$platform_digest" demo
           done
       - if: always()
         run: docker logout ghcr.io

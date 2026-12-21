@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0rc2 (2026-12-21)
+
+- Verify the AMD64 and ARM64 images by their individual platform digests. The first candidate hit a Docker cache conflict when pulling both platforms by the same index digest. The CLI behavior is unchanged.
+
 ## 0.1.0rc1 (2026-12-21)
 
 - Export a local Kometa `text_file` from JSON or private TMDB sources without writing to TMDB.

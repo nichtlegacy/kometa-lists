@@ -1,6 +1,6 @@
 # Release checklist
 
-The CI workflow runs tests and local image builds only. Publishing is a separate manual decision.
+The CI workflow runs tests and local image builds only. The separate [container workflow](.github/workflows/container.yml) only publishes when a maintainer manually runs it on an approved version tag. It pushes a versioned image and checks the resulting digest on both architectures. Verify package visibility and anonymous pulls separately.
 
 1. Check the entire candidate history, package contents, image layers and documentation for credentials, personal list data, internal infrastructure and unlicensed material. Confirm the current TMDB terms and attribution requirements.
 2. Run the README quick start from a clean checkout. Require green native amd64 and arm64 checks. Run the offline suite with no credentials. Check the exported movie IDs and order with Kometa's `text_file` builder.

@@ -6,6 +6,7 @@
 <br>
 Keep a ranking in order, collect picks that appear on multiple lists, or bring a private TMDB list into Plex through a local file.
 
+[![CI](https://github.com/nichtlegacy/kometa-lists/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nichtlegacy/kometa-lists/actions/workflows/ci.yml)
 [![Python 3.12 or newer](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](compose.yaml)
 [![Offline examples](https://img.shields.io/badge/Examples-offline-168765)](kometa_lists/examples/)
@@ -126,7 +127,7 @@ Run Kometa only after a successful export. Review the file first, as `sync_mode:
 
 ## Related projects
 
-[Kometa Config & Images](https://github.com/nichtlegacy/kometa-config-images) contains collection definitions and artwork examples. For the export above, keep the same collection title in Kometa and in the poster folder. **PosterOrbit** can stage an optional `Shared Picks/poster.jpg`. The exporter works independently of both projects.
+[Kometa Config & Images](https://github.com/nichtlegacy/kometa-config-images) contains collection definitions and artwork examples. For the export above, keep the same collection title in Kometa and in the poster folder. [PosterOrbit](https://github.com/nichtlegacy/posterorbit) can stage an optional `Shared Picks/poster.jpg`. The exporter works independently of both projects.
 
 ## Docker
 

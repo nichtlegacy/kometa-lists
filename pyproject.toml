@@ -11,6 +11,10 @@ readme = "README.md"
 license = "MIT"
 dependencies = []
 
+[project.urls]
+Repository = "https://github.com/nichtlegacy/kometa-lists"
+Issues = "https://github.com/nichtlegacy/kometa-lists/issues"
+
 [project.scripts]
 kometa-lists = "kometa_lists.cli:main"
 

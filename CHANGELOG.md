@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0rc1 (unreleased)
+## 0.1.0rc1 (2026-12-21)
 
 - Export a local Kometa `text_file` from JSON or private TMDB sources without writing to TMDB.
 - Reject overlapping exports to the same file and overlapping TMDB writes to the same target when writers share a state directory.

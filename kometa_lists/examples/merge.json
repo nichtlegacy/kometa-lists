@@ -1,0 +1,7 @@
+{
+  "demo": true,
+  "target": 900000000,
+  "mode": "merge",
+  "min_lists": 2,
+  "sources": [{"file": "first.json"}, {"file": "second.json"}]
+}

@@ -1,0 +1,16 @@
+services:
+  kometa-lists:
+    build: .
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      TMDB_V4_ACCOUNT_ID_FILE: /run/secrets/account_id
+      TMDB_V4_ACCESS_TOKEN_FILE: /run/secrets/access_token
+      TMDB_V4_READ_TOKEN_FILE: /run/secrets/read_token
+    volumes:
+      - ./config:/config:ro
+      - ./secrets:/run/secrets:ro
+      - ./data:/data
+      - ./state:/state
+      - ./exports:/exports

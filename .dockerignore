@@ -1,0 +1,7 @@
+**
+!kometa_lists/
+!kometa_lists/*.py
+!kometa_lists/examples/
+!kometa_lists/examples/*.json
+!LICENSE
+!Dockerfile

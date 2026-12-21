@@ -1,0 +1,16 @@
+/config/
+/state/
+/data/
+/exports/
+.*.kometa-lists.lock
+/secrets/
+.env*
+*.pem
+__pycache__/
+*.egg-info/
+.venv/
+.ruff_cache/
+.pytest_cache/
+build/
+dist/
+.DS_Store

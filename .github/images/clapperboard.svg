@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Kometa Lists</title>
+  <rect width="512" height="512" rx="108" fill="#101E35"/>
+  <g transform="rotate(-13 92 188)">
+    <path d="M92 188v-43q0-22 22-22h284q22 0 22 22v43z" fill="#F2F6FB"/>
+    <path d="M122 123h50l39 65h-50zm104 0h50l39 65h-50zm104 0h50l39 65h-50z" fill="#67DBBF"/>
+  </g>
+  <path d="M92 205h328v160q0 42-42 42H134q-42 0-42-42z" fill="#F2F6FB"/>
+  <path d="M94 205h50l-39 62H92v-59zm104 0h50l-39 62h-50zm104 0h50l-39 62h-50zm104 0h14v62h-53z" fill="#67DBBF"/>
+  <path d="M92 267h328" stroke="#101E35" stroke-width="14"/>
+  <g fill="#101E35">
+    <circle cx="151" cy="320" r="13"/><circle cx="151" cy="365" r="13"/>
+    <rect x="187" y="309" width="183" height="22" rx="11"/>
+    <rect x="187" y="354" width="127" height="22" rx="11"/>
+  </g>
+</svg>

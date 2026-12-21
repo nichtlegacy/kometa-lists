@@ -1,0 +1,9 @@
+# Changelog
+
+## 0.1.0rc1 (unreleased)
+
+- Export a local Kometa `text_file` from JSON or private TMDB sources without writing to TMDB.
+- Reject overlapping exports to the same file and overlapping TMDB writes to the same target when writers share a state directory.
+- Preview and apply movie mirrors, ranked mirrors and vote-based merges from local files and owned TMDB lists.
+- Require explicit approvals for public writes and removals. Preserve the current list when a ranking needs rebuilding.
+- Include an offline demo, a Docker Compose setup and per-target recovery snapshots.

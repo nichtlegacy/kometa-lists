@@ -1,0 +1,7 @@
+{
+  "demo": true,
+  "target": 900000000,
+  "mode": "mirror",
+  "ordered": true,
+  "sources": [{"file": "first.json"}, {"file": "second.json"}]
+}

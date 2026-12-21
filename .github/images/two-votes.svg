@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="334" viewBox="0 0 840 334" role="img" aria-labelledby="title description">
+  <title id="title">Shared movie picks</title>
+  <desc id="description">A local CLI export with a two-vote minimum keeps IDs 11 and 13 from two JSON files.</desc>
+  <rect x="1" y="1" width="838" height="332" rx="14" fill="#101925" stroke="#39485C" stroke-width="2"/>
+  <path d="M1 48H839" stroke="#314153"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <g fill="#A4B3C5" font-size="15">
+      <text x="28" y="31">friday.json + sunday.json</text>
+      <text x="810" y="31" text-anchor="end" fill="#7DDBBA">merge · min_lists = 2</text>
+    </g>
+    <g font-size="20" fill="#EBF0F6" xml:space="preserve">
+      <text x="28" y="85"><tspan fill="#7DDBBA">$</tspan> cat config/friday.json config/sunday.json</text>
+      <text x="28" y="113">{"count": 3, "ids": [<tspan fill="#F6CD80" font-weight="bold">11</tspan>, 12, <tspan fill="#F6CD80" font-weight="bold">13</tspan>]}</text>
+      <text x="28" y="141">{"count": 3, "ids": [<tspan fill="#F6CD80" font-weight="bold">13</tspan>, <tspan fill="#F6CD80" font-weight="bold">11</tspan>, 14]}</text>
+      <text x="28" y="181"><tspan fill="#7DDBBA">$</tspan> kometa-lists export config/picks.json -o exports/picks.txt</text>
+      <text x="28" y="209"><tspan fill="#A4B3C5">Exported 2 movies to exports/picks.txt</tspan></text>
+      <text x="28" y="249"><tspan fill="#7DDBBA">$</tspan> cat exports/picks.txt</text>
+      <text x="28" y="277"><tspan fill="#F6CD80">tmdb:11</tspan></text>
+      <text x="28" y="305"><tspan fill="#F6CD80">tmdb:13</tspan></text>
+    </g>
+  </g>
+</svg>
